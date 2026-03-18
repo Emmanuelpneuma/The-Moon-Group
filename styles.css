@@ -1,0 +1,23 @@
+.nav.buttons{
+position:fixed;   /* stay visible even when scrolling */
+top: 0;        
+right: 0;      
+width: 100%;
+background-color: rgb(152, 206, 206);
+display: flex;
+justify-content: flex-end;  /*puush the button to the right*/
+gap: 12px;        /* spacing between buttons*/
+padding: 12px 20px;
+}
+.nav-button a (
+text-decoration: none;
+)
+
+
+
+.nav-buttons a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
